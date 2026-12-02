@@ -103,7 +103,7 @@ fn copy_windows_dlls() {
 
     // vcpkg DLLs
     let vcpkg_dlls = [
-        "z.dll", // Previously was "zlib1.dll", but vcpkg seems to rename it to just "z.dll"
+        "libz.dll", // Previously was "zlib1.dll"; vcpkg installs it as libz.dll, which freerdp3.dll imports
         // "bz2.dll",
         "libssl-3-x64.dll",
         "libcrypto-3-x64.dll",
