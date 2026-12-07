@@ -4,6 +4,8 @@ version.workspace = true
 edition.workspace = true
 authors.workspace = true
 license.workspace = true
+# Not for crates.io (consumed as git dependency by uds-client/rdphtml5).
+publish = false
 
 [dependencies]
 freerdp-sys = { path = "../freerdp-sys" }
